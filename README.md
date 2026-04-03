@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Finance Dashboard (Fullstack)
 
 ## Repository Layout
@@ -83,3 +84,7 @@ finance-dashboard/
 - Use strong secrets in `JWT_SECRET` and database passwords.
 - In production, use HTTPS and stronger session management.
 - Add proper input validation and rate limiting before deploying.
+=======
+# Assessment
+Finance Dashboard Backend &amp; Frontend with role-based access control, transaction management, and real-time analytics APIs.
+>>>>>>> 348f27b4b1653f44c6d877ddc880dcd49ddf5b83
